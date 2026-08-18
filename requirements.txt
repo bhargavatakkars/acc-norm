@@ -1,0 +1,31 @@
+# ============================================================
+#  Accent Normalizer — Python Requirements
+#
+#  IMPORTANT: Python 3.6 is NOT supported by these packages.
+#  You MUST run this with Python 3.9+ (3.10 recommended).
+#  See PYTHON_COMPAT.md for how to get Python 3.10 on a
+#  corporate machine without administrator rights.
+# ============================================================
+
+# ── ASR ──────────────────────────────────────────────────────
+faster-whisper==1.1.1          # requires Python >=3.9
+
+# ── TTS ──────────────────────────────────────────────────────
+kokoro-onnx==0.4.3             # requires Python >=3.8
+onnxruntime==1.18.1            # requires Python >=3.8
+
+# ── Video / Audio ────────────────────────────────────────────
+moviepy==1.0.3                 # PINNED — v2.x breaks moviepy.editor
+pydub==0.25.1
+librosa==0.10.2
+soundfile==0.12.1
+
+# ── Numerics ─────────────────────────────────────────────────
+numpy==1.26.4                  # last version before 2.x API changes
+
+# ── UI ───────────────────────────────────────────────────────
+streamlit==1.35.0              # requires Python >=3.8
+
+# ── Config ───────────────────────────────────────────────────
+python-dotenv==1.0.1
+psutil==5.9.8
